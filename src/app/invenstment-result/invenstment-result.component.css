@@ -1,0 +1,6 @@
+.table-container table {
+  margin-left: auto;
+  margin-right: auto;
+  /* Optional: Set a specific width for the table if it's not full-width */
+  /* width: 80%; */ 
+}
